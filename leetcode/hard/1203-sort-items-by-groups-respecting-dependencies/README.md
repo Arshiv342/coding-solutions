@@ -49,9 +49,9 @@ Explanation: This is the same as example 1 except that 4 needs to be before 6 i
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42.1 MB  
-**Submitted:** 2026-12-03T19:09:03.176Z  
+**Runtime:** 36 ms (beats 39.14%)  
+**Memory:** 74.6 MB (beats 28.82%)  
+**Submitted:** 2026-12-03T19:09:07.791Z  
 
 ```java
 
